@@ -1,0 +1,11 @@
+packages:
+  - 'apps/*'
+  - 'components/*'
+overrides:
+  'glob': '8.0.3'
+allowBuilds:
+  browser-tabs-lock: true
+  core-js-bundle: true
+  esbuild: true
+  husky: true
+  rs-module-lexer: true
